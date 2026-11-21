@@ -104,6 +104,11 @@ export const metadata: Metadata = {
     title: TITRE_ACCUEIL,
     description: DESCRIPTION_ACCUEIL,
   },
+  // PREUVE DE PROPRIETE POUR GOOGLE SEARCH CONSOLE (21.11.2026), propriete
+  // « https://nawacorps.ch/ » du compte d Ayoub. A NE PAS RETIRER : Google
+  // la relit regulierement, et sans elle le site sort de la Search Console.
+  // Bing Webmaster importe le site depuis la Search Console, sans balise.
+  verification: { google: "Dnky0qS4Gqtg8j0kykicInim0sJ9P1wpufDCS_T22nE" },
 };
 
 /**
