@@ -146,6 +146,8 @@ const PAGES: readonly Entree[] = [
   ),
   // Les deux pages qui repondent a ce qui reste quand l offre est lue : qui
   // fait le travail, et comment on le joint.
+  // La page de la video de l agent mail (26.11.2026), le lien que le closer envoie.
+  { chemin: "/agent-mail", changeFrequency: "monthly", priority: 0.8, modifie: "2026-11-26" },
   { chemin: "/studio", changeFrequency: "monthly", priority: 0.6, modifie: "2026-10-25" },
   { chemin: "/contact", changeFrequency: "monthly", priority: 0.6, modifie: "2026-10-25" },
   {
