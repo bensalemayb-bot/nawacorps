@@ -17,7 +17,7 @@ import { SITE_NAME, alternatesPage, openGraphPage } from "@/lib/site";
 const CHEMIN = "/agent-mail";
 const SEO_TITRE = "Agent mail pour PME à Genève : il trie, il prépare les réponses";
 const SEO_DESCRIPTION =
-  "L'agent mail de Nawa Corps trie vos mails, prépare les réponses avec le bon document et se souvient de chaque client. Infomaniak et Outlook. Vous relisez, vous envoyez.";
+  "L'agent mail de Nawa Corps trie vos mails, prépare les réponses avec le bon document et se souvient de chaque client. Infomaniak, Outlook et Gmail. Vous relisez, vous envoyez.";
 
 export const metadata: Metadata = {
   title: { absolute: SEO_TITRE },
@@ -39,7 +39,7 @@ const CE_QU_IL_FAIT = [
   ["Il trie", "Devis, urgent, clients, factures : chaque mail est rangé dès qu'il arrive."],
   ["Il prépare les réponses", "Un client demande un devis ? La réponse est prête, avec le bon document."],
   ["Il se souvient de tout", "Il connaît vos clients et retrouve l'historique de chaque échange."],
-  ["Il se branche à vos outils", "Infomaniak ou Outlook, et votre CRM si vous en avez un."],
+  ["Il se branche à vos outils", "Infomaniak, Outlook ou Gmail, et votre CRM si vous en avez un."],
 ];
 
 export default function AgentMail() {
