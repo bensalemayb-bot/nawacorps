@@ -42,9 +42,11 @@ import {
 
 /**
  * Le suffixe « — Nawa Corps » vient du `template` du layout (site). Titre et
- * description de l audit CRO/SEO du 25.10.2026 (§4.4).
+ * description de l audit CRO/SEO du 25.10.2026 (§4.4). Titre raccourci le
+ * 28.11.2026 (audit Weblense, seuil de 58 signes suffixe compris) : « pour
+ * PME » est tombé, et il reprend mot pour mot le titre anglais.
  */
-const TITRE = "Ayoub Bensalem, assistants IA pour PME à Genève";
+const TITRE = "Ayoub Bensalem, assistants IA à Genève";
 const DESCRIPTION =
   "Qui fait le premier appel, la démo et le suivi. Une base par métier. Il ne s'engage jamais à votre place. Ce que nous ne prenons pas.";
 

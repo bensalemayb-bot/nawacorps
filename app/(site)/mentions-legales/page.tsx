@@ -20,7 +20,9 @@ import { CONTACT, EXPLOITANT, alternatesPage, openGraphPage, whatsappHref } from
  *    de rester a opacity:0.
  *  - AUCUN <h3> nu : sans regle CSS propre il prendrait le defaut navigateur
  *    en dev (ou Tailwind n emet rien) et `font-size:inherit` du preflight en
- *    prod. Les intitules utilisent .meta, identique dans les deux modes.
+ *    prod. Les intitules sont des h2.meta (depuis le 28.11.2026, pour que
+ *    les moteurs lisent la structure) : .meta fixe taille et graisse, et
+ *    `.studio-txt h2.meta` l espacement, identiques dans les deux modes.
  *
  * REECRITE LE 25 OCTOBRE 2026, sur le cas valide par l exploitant : raison
  * individuelle a Geneve, non inscrite au registre du commerce, non assujettie
@@ -86,16 +88,16 @@ function corps() {
         </div>
         <h1 className="t">Mentions légales</h1>
         <div className="studio-txt" style={{ marginTop: 40 }}>
-          <p className="meta">Exploitant</p>
+          <h2 className="meta">Exploitant</h2>
           <p>{EXPLOITANT.nomCommercial} est la raison individuelle de {EXPLOITANT.titulaire}, qui l&apos;exploite seul.</p>
           <p>Adresse postale : {EXPLOITANT.adresse}.</p>
           <p>Contact : <a className="lnk" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> — <a className="lnk" href={`tel:${CONTACT.telephone}`}>{CONTACT.telephoneAffiche}</a>.</p>
 
-          <p className="meta">Statut</p>
+          <h2 className="meta">Statut</h2>
           <p>Entreprise individuelle non inscrite au registre du commerce. Non assujettie à la TVA : les prix sont indiqués sans TVA, et aucune TVA n&apos;est facturée.</p>
           <p>Responsable du contenu : {EXPLOITANT.titulaire}.</p>
 
-          <p className="meta">Hébergement</p>
+          <h2 className="meta">Hébergement</h2>
           {/* Vercel n a pas de region suisse : le projet est fixe a Francfort
               (vercel.json, `fra1`). Si la region change, cette ligne,
               /confidentialite et leurs deux jumelles anglaises se changent
@@ -104,21 +106,21 @@ function corps() {
           <p>Site : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis, sur des serveurs situés à Francfort (Allemagne).</p>
           <p>Base de données : Neon, LLC (groupe Databricks), société américaine, sur des serveurs situés à Francfort (Allemagne).</p>
 
-          <p className="meta">Propriété intellectuelle</p>
+          <h2 className="meta">Propriété intellectuelle</h2>
           <p>Les textes, le design, les logos et le code de ce site appartiennent à {EXPLOITANT.titulaire} ({EXPLOITANT.nomCommercial}). Toute reproduction demande un accord écrit préalable. Les marques citées appartiennent à leurs titulaires.</p>
 
-          <p className="meta">Responsabilité</p>
+          <h2 className="meta">Responsabilité</h2>
           <p>Les informations du site sont données de bonne foi, sans garantie d&apos;exhaustivité. Leo, l&apos;assistant de conversation du site, est une démonstration automatisée : ses réponses ne valent ni offre ni engagement. Seule une offre écrite de {EXPLOITANT.nomCommercial} engage, aux conditions générales de vente.</p>
           <p>Les liens vers des services tiers (<a className="lnk" href={whatsappHref("fr")} target="_blank" rel="noopener">WhatsApp</a> notamment) mènent hors du site ; leurs exploitants en répondent.</p>
 
-          <p className="meta">Données personnelles et conditions</p>
+          <h2 className="meta">Données personnelles et conditions</h2>
           <p>
             Le traitement des données est décrit dans la{" "}
             <a className="lnk" href="/confidentialite">politique de confidentialité</a>. Les prestations sont régies par les{" "}
             <a className="lnk" href="/cgv">conditions générales de vente</a>.
           </p>
 
-          <p className="meta">Droit applicable et for</p>
+          <h2 className="meta">Droit applicable et for</h2>
           <p>Le droit suisse s&apos;applique. Le for est à Genève, sous réserve des fors impératifs prévus par la loi.</p>
 
           <p style={{ marginTop: 40 }}><a className="lnk" href="/">← Retour au site</a></p>

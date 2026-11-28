@@ -40,7 +40,7 @@ import { CONTACT, EXPLOITANT, alternatesPage, openGraphPage, whatsappHref } from
  *
  * MEME OSSATURE QUE LA PAGE FRANCAISE : statique, zero CSS et zero classe
  * nouvelle, aucun [data-reveal] ecrit a la main (Interactions.tsx en pose un
- * sur `h1.t`), aucun <h3> nu — les intitules utilisent .meta, identique en
+ * sur `h1.t`), aucun <h3> nu — les intitules sont des h2.meta (28.11.2026), identiques en
  * developpement et en production.
  *
  * PAS DE next/link : Interactions.tsx ne s'initialise qu'une fois, une
@@ -127,37 +127,37 @@ function corps() {
           </div>
           <h1 className="t">Legal notice</h1>
           <div className="studio-txt" style={{ marginTop: 40 }}>
-            <p className="meta">Operator</p>
+            <h2 className="meta">Operator</h2>
             <p>{EXPLOITANT.nomCommercial} is the sole proprietorship of {EXPLOITANT.titulaire}, who runs it alone.</p>
             <p>Postal address: {EXPLOITANT.adresseEn}.</p>
             <p>Contact: <a className="lnk" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> — <a className="lnk" href={`tel:${CONTACT.telephone}`}>{CONTACT.telephoneAffiche}</a>.</p>
 
-            <p className="meta">Status</p>
+            <h2 className="meta">Status</h2>
             <p>Sole proprietorship not entered in the commercial register. Not registered for VAT: prices are stated without VAT, and no VAT is charged.</p>
             <p>Person responsible for the content: {EXPLOITANT.titulaire}.</p>
 
-            <p className="meta">Hosting</p>
+            <h2 className="meta">Hosting</h2>
             {/* Miroir de app/(site)/mentions-legales/page.tsx : Vercel, region
                 Francfort (vercel.json, `fra1`). Les quatre pages legales se
                 changent ensemble si la region change. */}
             <p>Website: Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States, on servers located in Frankfurt (Germany).</p>
             <p>Database: Neon, LLC (Databricks group), a United States company, on servers located in Frankfurt (Germany).</p>
 
-            <p className="meta">Intellectual property</p>
+            <h2 className="meta">Intellectual property</h2>
             <p>The text, design, logos and code of this site belong to {EXPLOITANT.titulaire} ({EXPLOITANT.nomCommercial}). Any reproduction requires prior written agreement. The trademarks mentioned belong to their owners.</p>
 
-            <p className="meta">Liability</p>
+            <h2 className="meta">Liability</h2>
             <p>The information on this site is given in good faith, with no guarantee that it is complete. Leo, the site&apos;s conversation assistant, is an automated demonstration: its answers are neither an offer nor a commitment. Only a written offer from {EXPLOITANT.nomCommercial} is binding, under the general terms and conditions.</p>
             <p>Links to third-party services (<a className="lnk" href={whatsappHref("en")} target="_blank" rel="noopener">WhatsApp</a> in particular) lead off the site; their operators are responsible for them.</p>
 
-            <p className="meta">Personal data and terms</p>
+            <h2 className="meta">Personal data and terms</h2>
             <p>
               How data is processed is set out in the{" "}
               <a className="lnk" href={lien(LOCALE, "/confidentialite")}>privacy policy</a>. Our services are governed by the{" "}
               <a className="lnk" href={lien(LOCALE, "/cgv")}>general terms and conditions</a>.
             </p>
 
-            <p className="meta">Governing law and jurisdiction</p>
+            <h2 className="meta">Governing law and jurisdiction</h2>
             <p>Swiss law applies. The place of jurisdiction is Geneva, subject to any mandatory place of jurisdiction provided by law.</p>
 
             <p style={{ marginTop: 40 }}><a className="lnk" href={lien(LOCALE, "/")}>← Back to the site</a></p>

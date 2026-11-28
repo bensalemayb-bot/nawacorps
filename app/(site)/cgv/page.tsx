@@ -39,8 +39,10 @@ import { CONTACT, EXPLOITANT, SITE_NAME, alternatesPage, openGraphPage } from "@
  * l anglaise le dit.
  *
  * MEME GABARIT QUE LES PAGES LEGALES : .wrap, .sec-head, h1.t, .studio-txt,
- * .meta pour les intitules — zero CSS nouveau, aucun [data-reveal] a la main,
- * aucun <h3> nu.
+ * h2.meta pour les intitules d article — aucun [data-reveal] a la main,
+ * aucun <h3> nu. Des h2 et non des <p> depuis le 28.11.2026 : l audit
+ * Weblense comptait 0 H2 sur 1 165 mots. Le rendu ne change pas (regle
+ * `.studio-txt h2.meta` de binacore.css, qui reprend celle des <p>).
  */
 export const dynamic = "force-dynamic";
 
@@ -78,7 +80,7 @@ const TEXTES: Record<Locale, Textes> = {
   fr: {
     titre: "Conditions générales de vente",
     seoDescription:
-      "CGV de Nawa Corps (B2B) : démo, essai, mise en place, abonnement, prix, paiement, résiliation, données et droit applicable.",
+      "CGV de Nawa Corps (B2B), version du 25 octobre 2026 : démo, essai, mise en place, abonnement, prix, paiement, résiliation, données et droit suisse.",
     fil: { accueil: "Accueil" },
     meta: "Nawa Corps · B2B",
     version: "Version du 25 octobre 2026.",
@@ -416,7 +418,7 @@ export async function corpsCgv(locale: Locale) {
             {t.avertissement ? <p>{t.avertissement}</p> : null}
             {t.articles.map((article) => (
               <div key={article.titre}>
-                <p className="meta">{article.titre}</p>
+                <h2 className="meta">{article.titre}</h2>
                 {article.paragraphes.map((p) => (
                   <p key={p}>{remplir(p, locale, prix)}</p>
                 ))}

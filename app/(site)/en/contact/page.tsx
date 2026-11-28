@@ -141,7 +141,7 @@ const PLAGE = `${enHeure(HORAIRES.ouverture)}–${enHeure(HORAIRES.fermeture)}`;
  */
 const TITRE = "Contact Nawa Corps in Geneva: phone, WhatsApp";
 const DESCRIPTION =
-  "Phone, WhatsApp, email or the form. Tell us your trade and what takes up your evenings. A reply the next working day.";
+  "Phone, WhatsApp, email or the form, Monday to Saturday from 9am to 7pm. Tell us your trade and what takes up your evenings. A reply the next working day.";
 
 export const metadata: Metadata = {
   title: { absolute: TITRE },

@@ -124,7 +124,7 @@ type TextesServices = {
 
 const TEXTES: Record<Locale, TextesServices> = {
   fr: {
-    seoTitre: "Assistant IA en détail : devis, relances, demandes · Genève",
+    seoTitre: "Assistant IA : demandes, devis, relances · Genève",
     seoDescription:
       "Ce qu'il fait, métier par métier, et ce qu'il ne fait jamais seul : aucun prix ni devis sans votre accord. Données de l'assistant hébergées en Suisse.",
     meta: "L'assistant",
