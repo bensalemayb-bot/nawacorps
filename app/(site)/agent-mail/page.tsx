@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import FooterContact from "@/components/FooterContact";
 import SchemaPage from "@/components/SchemaPage";
+import VideoDemo from "@/components/VideoDemo";
 import { SITE_NAME, alternatesPage, openGraphPage } from "@/lib/site";
 
 /**
@@ -15,6 +16,8 @@ import { SITE_NAME, alternatesPage, openGraphPage } from "@/lib/site";
  */
 
 const CHEMIN = "/agent-mail";
+/** Le calendrier d'Ayoub (30.11.2026) : le visiteur réserve son appel ici. */
+const RESERVER = "https://calendly.com/bensalem-ayb/new-meeting";
 const SEO_TITRE = "Agent mail pour PME à Genève : il trie, il prépare les réponses";
 const SEO_DESCRIPTION =
   "L'agent mail de Nawa Corps trie vos mails, prépare les réponses avec le bon document et se souvient de chaque client. Infomaniak, Outlook et Gmail. Vous relisez, vous envoyez.";
@@ -92,6 +95,16 @@ export default function AgentMail() {
             </figcaption>
           </figure>
 
+          {/* 30.11.2026 (Ayoub) : sous sa vidéo, la démonstration filmée du vrai agent mail
+              (la même que /demonstrations, components/VideoDemo.tsx). */}
+          <h2 data-reveal style={{ fontSize: "1.4rem", margin: "64px 0 0" }}>
+            Le vrai agent, en action
+          </h2>
+          <VideoDemo
+            legende="Une demande arrive. L'agent la classe et prépare la réponse. Vous la relisez, vous l'envoyez. Noms et adresses floutés."
+            libelle="Agent mail en service : une boîte mail triée par catégories, un mail de client ouvert, l'assistant prépare un brouillon de réponse que le patron relit puis envoie."
+          />
+
           <div
             style={{
               display: "grid",
@@ -108,15 +121,27 @@ export default function AgentMail() {
             ))}
           </div>
 
-          <p className="lede" data-reveal style={{ marginTop: 48 }}>
-            Rien ne part sans vous. On l&apos;installe dans votre bureau et on le règle avec vous,
-            sur vos vrais mails.
-          </p>
-          <p data-reveal style={{ marginTop: 24 }}>
-            <a className="btn" href="/contact">
-              En parler avec Ayoub
-            </a>
-          </p>
+          {/* 30.11.2026 (Ayoub) : la page sert à réserver un appel avec lui (pas une page de vente). */}
+          <div id="reserver" data-reveal style={{ marginTop: 72 }}>
+            <h2 style={{ fontSize: "1.6rem", margin: "0 0 12px" }}>Réservez un appel avec Ayoub</h2>
+            <p className="lede" style={{ margin: 0 }}>
+              Je vous montre l&apos;assistant sur vos propres mails, en courte visio. Vous choisissez
+              le créneau qui vous arrange.
+            </p>
+            <p style={{ marginTop: 24 }}>
+              <a
+                className="btn"
+                href={RESERVER}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Choisir un créneau
+              </a>
+            </p>
+            <p className="petit" style={{ marginTop: 12, opacity: 0.7 }}>
+              Rien ne part sans vous. On l&apos;installe dans votre bureau et on le règle avec vous.
+            </p>
+          </div>
         </div>
       </section>
 
